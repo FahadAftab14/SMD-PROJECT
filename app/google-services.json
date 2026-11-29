@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "222215071410",
+    "firebase_url": "https://pennytrack-46d2d-default-rtdb.firebaseio.com",
+    "project_id": "pennytrack-46d2d",
+    "storage_bucket": "pennytrack-46d2d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:222215071410:android:b88f0e48311abbf275cbab",
+        "android_client_info": {
+          "package_name": "com.pennytrack.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTKUsmCkE_9n5dR8wBXTqvj-MLNPGl_wg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
