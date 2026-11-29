@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#111112</color>
+    <color name="card">#1C1C1E</color>
+    <color name="card_alt">#262628</color>
+    <color name="icon_bg">#2C2C2E</color>
+    <color name="stroke">#2F2F32</color>
+    <color name="text_primary">#EDEDED</color>
+    <color name="text_secondary">#9A9A9E</color>
+    <color name="green">#86D8A5</color>
+    <color name="green_bar">#A8D8B9</color>
+    <color name="green_soft">#CDF3DA</color>
+    <color name="on_button">#0F2A1A</color>
+    <color name="red">#F5A9A0</color>
+    <color name="grey_bar">#5A5A5E</color>
+</resources>
