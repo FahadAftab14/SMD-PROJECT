@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="20dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Create new category" android:textColor="@color/text_primary" android:textSize="20sp" android:textStyle="bold" />
+    <EditText android:id="@+id/etCatName" style="@style/PennyInput" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="16dp" android:hint="Category name"
+        android:inputType="textCapWords" />
+    <Spinner android:id="@+id/spIcon" style="@style/PennySpinner" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="12dp" />
+    <EditText android:id="@+id/etCatBudget" style="@style/PennyInput" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Monthly budget (optional)"
+        android:inputType="numberDecimal" />
+    <TextView android:id="@+id/tvCatError" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:textColor="@color/red" android:textSize="13sp" android:visibility="gone" />
+</LinearLayout>

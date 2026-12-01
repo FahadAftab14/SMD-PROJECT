@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:id="@+id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="@color/text_primary" android:textSize="26sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tvSubtitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="@color/text_secondary" android:textSize="13sp" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+            android:background="@drawable/bg_card" android:orientation="vertical" android:padding="18dp">
+            <TextView android:id="@+id/tvSummaryLabel" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:letterSpacing="0.08" android:textColor="@color/text_secondary" android:textSize="11sp" />
+            <TextView android:id="@+id/tvSummaryAmount" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textSize="32sp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+                android:background="@drawable/bg_card_alt" android:orientation="horizontal" android:padding="12dp">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:id="@+id/tvStatLeftLabel" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="@color/text_secondary" android:textSize="12sp" />
+                    <TextView android:id="@+id/tvStatLeft" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="@color/text_primary" android:textSize="14sp" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:gravity="end" android:orientation="vertical">
+                    <TextView android:id="@+id/tvStatRightLabel" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="@color/text_secondary" android:textSize="12sp" />
+                    <TextView android:id="@+id/tvStatRight" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="@color/green" android:textSize="14sp" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/layoutProgress" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:orientation="vertical">
+                <ProgressBar android:id="@+id/progressBudget" style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent" android:layout_height="8dp" android:progressDrawable="@drawable/progress_green" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp" android:orientation="horizontal">
+                    <TextView android:id="@+id/tvUtilized" android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                    <TextView android:id="@+id/tvTarget" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="@color/text_secondary" android:textSize="12sp" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnAdd" android:layout_width="match_parent"
+            android:layout_height="56dp" android:layout_marginTop="14dp" android:textColor="@color/text_primary"
+            android:textSize="15sp" app:backgroundTint="@color/card_alt" app:cornerRadius="16dp"
+            app:icon="@drawable/ic_add" app:iconGravity="textStart" app:iconTint="@color/text_primary" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp"
+            android:orientation="horizontal">
+            <LinearLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"
+                android:background="@drawable/bg_card_alt" android:gravity="center_vertical" android:orientation="horizontal"
+                android:paddingStart="14dp">
+                <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_search" />
+                <EditText android:id="@+id/etSearch" android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:background="@null" android:imeOptions="actionSearch" android:inputType="text"
+                    android:maxLines="1" android:paddingStart="10dp" android:textColor="@color/text_primary"
+                    android:textColorHint="#6E6E73" android:textSize="14sp" />
+            </LinearLayout>
+            <ImageButton android:id="@+id/btnFilter" android:layout_width="48dp" android:layout_height="48dp"
+                android:layout_marginStart="10dp" android:background="@drawable/bg_card_alt"
+                android:contentDescription="Filter" android:src="@drawable/ic_tune" android:tint="@color/text_primary" />
+        </LinearLayout>
+
+        <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:scrollbars="none">
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                <TextView android:id="@+id/chipAll" style="@style/PennyChip" android:text="All" />
+                <TextView android:id="@+id/chipSort" style="@style/PennyChip" />
+                <TextView android:id="@+id/chipCategory" style="@style/PennyChip" />
+                <TextView android:id="@+id/chipMonth" style="@style/PennyChip" />
+                <TextView android:id="@+id/chipDate" style="@style/PennyChip" />
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp"
+            android:orientation="horizontal">
+            <TextView android:id="@+id/tvFilteredLabel" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:textColor="@color/text_secondary" android:textSize="13sp" />
+            <TextView android:id="@+id/tvFilteredTotal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textSize="14sp" android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView android:id="@+id/tvEmpty" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center" android:padding="28dp" android:text="No transactions found"
+            android:textColor="@color/text_secondary" android:visibility="gone" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvTransactions" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
