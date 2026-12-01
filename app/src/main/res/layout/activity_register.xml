@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="Create account" android:textColor="@color/text_primary"
+            android:textSize="28sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp" android:text="Tell us a little about you" android:textColor="@color/text_secondary" />
+        <EditText android:id="@+id/etName" style="@style/PennyInput" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Full name" android:inputType="textPersonName" />
+        <EditText android:id="@+id/etEmail" style="@style/PennyInput" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Email"
+            android:inputType="textEmailAddress" />
+        <EditText android:id="@+id/etAge" style="@style/PennyInput" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Age" android:inputType="number" />
+        <Spinner android:id="@+id/spGender" style="@style/PennySpinner" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="12dp" />
+        <EditText android:id="@+id/etAccount" style="@style/PennyInput" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="12dp"
+            android:hint="Account name (e.g. HDFC Salary Card)" android:inputType="textCapWords" />
+        <EditText android:id="@+id/etPassword" style="@style/PennyInput" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Password (min 6 characters)"
+            android:inputType="textPassword" />
+        <EditText android:id="@+id/etConfirm" style="@style/PennyInput" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Confirm password"
+            android:inputType="textPassword" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnRegister"
+            android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="20dp"
+            android:text="Register" android:textColor="@color/on_button" android:textSize="16sp"
+            app:backgroundTint="@color/green_soft" app:cornerRadius="16dp" />
+        <TextView android:id="@+id/tvLogin" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:gravity="center" android:padding="8dp"
+            android:text="Already have an account? Log in" android:textColor="@color/green" />
+    </LinearLayout>
+</ScrollView>
