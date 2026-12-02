@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="20dp">
+    <TextView android:id="@+id/tvBudgetTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Set new budget" android:textColor="@color/text_primary" android:textSize="20sp" android:textStyle="bold" />
+    <Spinner android:id="@+id/spCategory" style="@style/PennySpinner" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="16dp" />
+    <EditText android:id="@+id/etBudgetAmount" style="@style/PennyInput" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Monthly budget amount (Rs.)"
+        android:inputType="numberDecimal" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:orientation="horizontal">
+        <Spinner android:id="@+id/spMonth" style="@style/PennySpinner" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1" />
+        <Spinner android:id="@+id/spYear" style="@style/PennySpinner" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_marginStart="10dp" android:layout_weight="1" />
+    </LinearLayout>
+    <TextView android:id="@+id/tvBudgetError" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:textColor="@color/red" android:textSize="13sp" android:visibility="gone" />
+</LinearLayout>
